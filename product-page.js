@@ -11,7 +11,7 @@ if (!product) {
   document.title = `${product.name} | گالری مونالیزا`;
   document.querySelector('#crumbName').textContent = product.name;
   document.querySelector('#detailName').textContent = product.name;
-  document.querySelector('#detailImage').src = `images/products/${product.image}`;
+  document.querySelector('#detailImage').src = `images/products/${product.image}?v=2`;
   document.querySelector('#detailImage').alt = product.alt;
   document.querySelector('#detailType').textContent = product.type === 'triptych' ? 'مجموعه تابلوهای سه‌تکه' : 'تابلوی تکی';
   document.querySelector('#detailCategory').textContent = product.category === 'nature' ? 'طبیعت' : product.category === 'abstract' ? 'آبستره' : product.category === 'classic' ? 'کلاسیک' : 'مینیمال';
